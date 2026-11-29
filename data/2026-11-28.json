@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2126617815084102134",
+      "title": "开会读书写东西 5 条速用指令",
+      "category": "总结",
+      "summary": "会议纪要、论文速读、文案三版改写、选题和计划，五个场景各一句提示词。",
+      "prompt": "1 会议纪要：「把这段会议记录整理成：决定事项、待办、负责人、截止时间」\n2 读论文：「用 300 字讲清这篇论文：研究问题、方法、结论、不足」\n3 改文案：「这段文案改 3 版：正式版、活泼版、极简版，各不超过 100 字」\n4 找灵感：「围绕[主题]给我 10 个选题，要具体、有争议、能写出干货」\n5 做计划：「下周我要完成[目标]，每天 2 小时，排个日程表」",
+      "lang": "zh",
+      "author": "Zhuguan135351",
+      "authorName": "竹官",
+      "url": "https://x.com/Zhuguan135351/status/2126617815084102134",
+      "createdAt": "2026-11-28T10:02:52.000Z",
+      "likes": 1,
+      "bookmarks": 0
+    },
+    {
+      "id": "2126611868022145183",
+      "title": "把零散笔记变成可复用指令",
+      "category": "其他",
+      "summary": "把凌乱的笔记改写成给未来助手的指令，攒成下次能直接用的提示词。",
+      "prompt": "rewrite this as instructions for a future assistant",
+      "lang": "en",
+      "author": "vintuxai",
+      "authorName": "Vintuxai",
+      "url": "https://x.com/vintuxai/status/2126611868022145183",
+      "createdAt": "2026-11-28T09:39:14.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2126455658937569361",
+      "title": "会议转录速记模板",
+      "category": "总结",
+      "summary": "把会议转录整理成 30 词摘要、决定事项和带负责人与截止时间的待办。",
+      "prompt": "Summarize transcript: TLDR(30w); Decisions: bullets; Actions: Owner|Due|Task",
+      "lang": "en",
+      "author": "robertcodesai",
+      "authorName": "Robert Codes AI🤖",
+      "url": "https://x.com/robertcodesai/status/2126455658937569361",
+      "createdAt": "2026-11-27T23:18:31.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    }
+  ]
+}

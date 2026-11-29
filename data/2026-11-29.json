@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2126918068618096860",
+      "title": "客服回复改写",
+      "category": "邮件",
+      "summary": "把客服回复改得清楚、友好、专业，删掉多余词，并给出一个下一步建议。",
+      "prompt": "Rewrite this reply in a clear, friendly and professional tone. Keep the meaning, remove unnecessary words, and suggest one helpful next step.",
+      "lang": "en",
+      "author": "SupportPilotAI",
+      "authorName": "SupportFlow",
+      "url": "https://x.com/SupportPilotAI/status/2126918068618096860",
+      "createdAt": "2026-11-29T05:55:58.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2126723521019539684",
+      "title": "200 词以内的求职信",
+      "category": "求职",
+      "summary": "根据职位描述和简历，挑出三项最匹配的技能写一封自信不卑微的求职信。",
+      "prompt": "Write a cover letter for this job post. Here's my CV. Match my 3 strongest skills to their needs. Under 200 words. Confident, not desperate.",
+      "lang": "en",
+      "author": "HumansUrWelcome",
+      "authorName": "HumansUrWelcome",
+      "url": "https://x.com/HumansUrWelcome/status/2126723521019539684",
+      "createdAt": "2026-11-28T17:02:54.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    }
+  ]
+}
