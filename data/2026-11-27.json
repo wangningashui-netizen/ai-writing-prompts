@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2126005506992943239",
+      "title": "删减 30% 不丢细节",
+      "category": "润色",
+      "summary": "把稿子压短三成，保留具体信息，并标出含糊的地方。",
+      "prompt": "Cut this by 30% without losing any specific detail. Mark anything vague.",
+      "lang": "en",
+      "author": "StackedAlpha",
+      "authorName": "Stacked Alpha | AI x Money",
+      "url": "https://x.com/StackedAlpha/status/2126005506992943239",
+      "createdAt": "2026-11-26T17:29:46.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    }
+  ]
+}

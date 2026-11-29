@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2125255355718627422",
+      "title": "冷邮件找切入角度并自查",
+      "category": "邮件",
+      "summary": "先让 AI 站在创始人角度找出最强切入点，写完后再以收件人视角自查重写，控制在 150 词内。",
+      "prompt": "\"Act as a founder receiving cold emails from potential hires.\n\nI've shared information about the company, its founder, and my background.\n\nFind the strongest connection between what this company needs right now and what I can bring to the table.\n\nDon't invent problems or make assumptions. Use only details supported by the information I've provided.\n\nGive me 3 possible angles for reaching out. Each should be specific to this company and explain why my experience is relevant.\"\n\n\"Read this email as the founder. Would you understand why I'm contacting you, what I can bring, and why I'm relevant to your company? If not, rewrite it. Keep it natural, direct, and under 150 words.\"",
+      "lang": "en",
+      "author": "Surbhi_Insights",
+      "authorName": "Surbhi Jain",
+      "url": "https://x.com/Surbhi_Insights/status/2125255355718627422",
+      "createdAt": "2026-11-24T15:48:56.000Z",
+      "likes": 5,
+      "bookmarks": 2
+    },
+    {
+      "id": "2125153156245897691",
+      "title": "改写给累了一天的同事看",
+      "category": "润色",
+      "summary": "让 AI 输出更好读：以人或具体组件做主语，不堆叠名词。",
+      "prompt": "Rewrite this for a colleague at the end of a long day. Use people or named components as subjects and never stack three nouns.",
+      "lang": "en",
+      "author": "MrDanielKrol",
+      "authorName": "Daniel Król 👑",
+      "url": "https://x.com/MrDanielKrol/status/2125153156245897691",
+      "createdAt": "2026-11-24T09:02:50.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2125093402530529472",
+      "title": "像给聪明朋友发消息一样重写",
+      "category": "润色",
+      "summary": "AI 回答太空泛时贴上这句，去掉术语和废话，并要求给一个具体例子。",
+      "prompt": "Rewrite this like you're texting a smart friend who hates fluff. Cut every buzzword and give me one concrete example.",
+      "lang": "en",
+      "author": "uptodivyansh",
+      "authorName": "Divyansh",
+      "url": "https://x.com/uptodivyansh/status/2125093402530529472",
+      "createdAt": "2026-11-24T05:05:24.000Z",
+      "likes": 1,
+      "bookmarks": 1
+    },
+    {
+      "id": "2124933499878625640",
+      "title": "找出需要出处的说法",
+      "category": "润色",
+      "summary": "让 AI 标出稿子里哪些说法需要来源，再自己核实，避免编造。",
+      "prompt": "Which claims in this draft need a source?",
+      "lang": "en",
+      "author": "Digistore24",
+      "authorName": "Digistore24",
+      "url": "https://x.com/Digistore24/status/2124933499878625640",
+      "createdAt": "2026-11-23T18:30:00.000Z",
+      "likes": 1,
+      "bookmarks": 0
+    }
+  ]
+}

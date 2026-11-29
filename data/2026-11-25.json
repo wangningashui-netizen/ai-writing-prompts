@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-25",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2125454265191944639",
+      "title": "一句话去掉套话",
+      "category": "润色",
+      "summary": "在提示词末尾加一句约束，让回答平实口语化、不再用“总而言之”这类套话。",
+      "prompt": "请用平实、口语化的中文回答，禁止使用‘总而言之’、‘不可否认’、‘综上所述’等任何套话",
+      "lang": "zh",
+      "author": "daydrifty",
+      "authorName": "走神",
+      "url": "https://x.com/daydrifty/status/2125454265191944639",
+      "createdAt": "2026-11-25T04:59:20.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    }
+  ]
+}

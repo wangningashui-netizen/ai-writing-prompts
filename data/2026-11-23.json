@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-23",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2124830319521976351",
+      "title": "去掉 AI 味的负面清单",
+      "category": "润色",
+      "summary": "贴在任何写作提示词末尾，禁掉套话、排比和段尾总结，让文字更像真人写的。",
+      "prompt": "不要用这些词和句式：值得注意的是、总而言之、在当今社会、随着……的发展。不要排比三连，不要每段结尾都来一句总结。句子长短交错，就像跟同事说话一样写。",
+      "lang": "zh",
+      "author": "ai_lingshu",
+      "authorName": "灵枢",
+      "url": "https://x.com/ai_lingshu/status/2124830319521976351",
+      "createdAt": "2026-11-23T11:40:00.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2124816746964021640",
+      "title": "让 AI 写得更自然的 5 条改写指令",
+      "category": "润色",
+      "summary": "五条英文改写提示词：口语化、顺畅衔接、替换套话、去生硬、加强个人语气。",
+      "prompt": "1. The Natural Writing Prompt\n\n\"Rewrite the following text using simple, everyday language. Make it sound relaxed, clear, and conversational. Remove unnecessary formal expressions and keep the original meaning.\n\nText: [Paste here]\"\n\n2. The Smooth Flow Prompt\n\n\"Improve the flow of this content. Connect ideas naturally, vary sentence lengths, and eliminate repetitive sentence structures. Make it easy to read without sounding scripted.\n\nText: [Paste here]\"\n\n3. The Robotic Language Editor\n\n\"Review this text and replace generic expressions, predictable phrases, and awkward wording with more specific and natural alternatives. Keep the message clear and authentic.\n\nText: [Paste here]\"\n\n4. The Real-Voice Editor\n\n\"Read this content carefully and rewrite sentences that sound stiff, formal, or unnatural. Make the language feel effortless, relatable, and suitable for everyday communication.\n\nText: [Paste here]\"\n\n5. The Personal Voice Enhancer\n\n\"Rewrite this content with a distinctive voice and stronger personality. Make the opinions clearer, the expressions more engaging, and the tone more relatable. Avoid generic writing.\n\nText: [Paste here]\"",
+      "lang": "en",
+      "author": "abs_crea8or",
+      "authorName": "Abkr Sadiq | AI",
+      "url": "https://x.com/abs_crea8or/status/2124816746964021640",
+      "createdAt": "2026-11-23T10:46:04.000Z",
+      "likes": 15,
+      "bookmarks": 13
+    },
+    {
+      "id": "2124807942524555619",
+      "title": "公文材料去 AI 腔 10 条",
+      "category": "公文",
+      "summary": "10 条改写指令，专门给公文、汇报、调研材料去模板化，贴合体制文稿语感。",
+      "prompt": "1、改写文稿，删掉排比空话、套话、同质化对仗句，语言平实克制，多用机关写实表述，不刻意拔高、不堆砌辞藻，保留原有工作逻辑和核心信息。\n2、对文稿做口语化转正式润色，模拟办公室手写初稿的质感，句子长短错落，避免句式整齐划一、AI 标志性长排比，保留务实叙事风格。\n3、精简修饰性形容词，删除虚泛的表态式语句，只留事实、举措、成效、问题，文风像一线业务梳理材料，不追求文采华丽。\n4、重构行文语序，打破 AI 固定起承转合模板，适当使用短句、承接式过渡，减少 “持续深化、有力推进、扎实开展” 这类高频万能词重复。\n5、在不改动政策原意、工作数据的前提下，调整段落内部表达逻辑，避免每段都是 “目的 — 举措 — 成效” 的标准化三段式结构。\n6、润色材料，弱化书面渲染感，贴合本地工作汇报语境，用词符合地方政府文稿习惯，杜绝网络式、宣传软文式表达，不强行升华。\n7、逐句排查 AI 套话并替换：删掉 “凝心聚力、多措并举、多点发力、赋能增效” 这类泛用标签词，换成具体、落地的工作表述。\n8、改写时允许少量自然承接，不必追求每一句都工整对仗，适当保留务实的陈述语气，不要全篇都是高度格式化的论断句。\n9、调整文稿细节表达，减少同质化过渡句，多用陈述事实、复盘情况的写法，风格对标成熟秘书手写修改稿，不露 AI 生成痕迹。\n10、通读校准全文，统一成连贯、沉稳的叙事节奏，避免段落文风割裂，去掉重复的同义表述，重点突出问题导向、结果导向。",
+      "lang": "zh",
+      "author": "smith_john69181",
+      "authorName": "john smith",
+      "url": "https://x.com/smith_john69181/status/2124807942524555619",
+      "createdAt": "2026-11-23T10:11:05.000Z",
+      "likes": 1,
+      "bookmarks": 2
+    }
+  ]
+}
