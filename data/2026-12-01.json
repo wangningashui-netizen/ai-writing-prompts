@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2127771147932401739",
+      "title": "捐赠感谢信模板",
+      "category": "其他",
+      "summary": "为机构写一页带占位符的捐赠感谢信，覆盖税务确认要点，并对照说明每项写在哪句。",
+      "prompt": "\"Write a one-page donor thank-you letter for [your organization's name]. Use these placeholders exactly: {FirstName}, {GiftAmount}, {GiftDate}. Include every item on the IRS list below that applies to a cash gift where the donor got nothing in return. Keep it warm and plain. Then show me which sentence covers each IRS item.\"",
+      "lang": "en",
+      "author": "BrianJMcGinn",
+      "authorName": "Brian McGinn",
+      "url": "https://x.com/BrianJMcGinn/status/2127771147932401739",
+      "createdAt": "2026-12-01T14:25:48.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    }
+  ]
+}

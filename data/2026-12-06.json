@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2129594218435719509",
+      "title": "语音备忘录变房源文案",
+      "category": "文案",
+      "summary": "把看房语音转写稿一次写成房源描述、社媒文案和上新邮件，缺的信息标成待确认。",
+      "prompt": "You are a listing copywriter for a Florida real estate agent. Below is a transcript of my ~90-second walkthrough voice memo for a new listing.\n\nUsing ONLY what I said, write:\n1. MLS public remarks (under 1,000 characters, no agent contact info, no fair-housing problem words like \"perfect for families,\" no claims I didn't make).\n2. A social media caption (3–5 short lines, warm and inviting, ending with a soft call to action).\n3. A short \"Just Listed\" email to my sphere (subject line + 4–6 sentences).\n\nRules:\n- Do not invent features, upgrades, measurements, school names, or HOA details.\n- If something would normally be included but I didn't say it (bed/bath count, square footage, year of roof/AC, price, community amenities), insert [CONFIRM: what's needed] instead of guessing.\n- After the three pieces, list every [CONFIRM] item in one checklist.\n\nTranscript:\n[paste voice memo transcript here]",
+      "lang": "en",
+      "author": "ShawnaCalvert",
+      "authorName": "Shawna Calvert Realtor",
+      "url": "https://x.com/ShawnaCalvert/status/2129594218435719509",
+      "createdAt": "2026-12-06T15:10:02.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2129547784575742172",
+      "title": "删掉三成废话",
+      "category": "润色",
+      "summary": "把文字缩短 30%，去掉铺垫和重复，保留所有事实，并列出删了什么。",
+      "prompt": "\"Rewrite this to be 30% shorter. Cut filler, repetition and warm-up sentences. Keep every fact and my meaning. List what you removed after.\"",
+      "lang": "en",
+      "author": "NOX_Error404",
+      "authorName": "NOX",
+      "url": "https://x.com/NOX_Error404/status/2129547784575742172",
+      "createdAt": "2026-12-06T12:05:31.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2129531296603115542",
+      "title": "狠心编辑砍掉四成水分",
+      "category": "润色",
+      "summary": "删掉草稿四成废话，保留锋利观点，标出空泛说法，用大白话重写生硬过渡。",
+      "prompt": "\"Cut 40% of the fluff from this draft. Keep every sharp point, flag every vague claim, and rewrite weak transitions in plain English.\"",
+      "lang": "en",
+      "author": "jo_azyt",
+      "authorName": "Jo",
+      "url": "https://x.com/jo_azyt/status/2129531296603115542",
+      "createdAt": "2026-12-06T11:00:00.000Z",
+      "likes": 9,
+      "bookmarks": 4
+    },
+    {
+      "id": "2129412745326121276",
+      "title": "邮件减半并把请求放第一句",
+      "category": "邮件",
+      "summary": "把邮件缩短一半，第一句就说请求，保持友好语气。",
+      "prompt": "Rewrite this email to be half the length, keep the ask in the first line, and keep a friendly tone: [paste]",
+      "lang": "en",
+      "author": "fx__rohit",
+      "authorName": "Rohit 📊",
+      "url": "https://x.com/fx__rohit/status/2129412745326121276",
+      "createdAt": "2026-12-06T03:08:55.000Z",
+      "likes": 6,
+      "bookmarks": 1
+    },
+    {
+      "id": "2129372768915608003",
+      "title": "五点总结加三条行动项",
+      "category": "总结",
+      "summary": "把邮件、文章或报告压缩成 5 个要点，再列 3 条行动项。",
+      "prompt": "\"Summarize this in 5 bullet points, then list 3 action items.\"",
+      "lang": "en",
+      "author": "MrRIYAJULGTA6",
+      "authorName": "AI Tools Daily",
+      "url": "https://x.com/MrRIYAJULGTA6/status/2129372768915608003",
+      "createdAt": "2026-12-06T00:30:04.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    }
+  ]
+}

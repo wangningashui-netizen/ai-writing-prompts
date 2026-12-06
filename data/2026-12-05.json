@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2129193707010466104",
+      "title": "AIDA 框架销售文案",
+      "category": "文案",
+      "summary": "用 AIDA 框架把产品描述改写成有情绪、讲利益、带紧迫感但不浮夸的销售文案。",
+      "prompt": "“Rewrite this [product/description] into high-converting sales copy using the AIDA framework.\nMake it emotional, benefit-focused, and urgency-driven. Sound authentic, never hypey.”",
+      "lang": "en",
+      "author": "Flagvance",
+      "authorName": "Pori",
+      "url": "https://x.com/Flagvance/status/2129193707010466104",
+      "createdAt": "2026-12-05T12:38:32.000Z",
+      "likes": 1,
+      "bookmarks": 2
+    },
+    {
+      "id": "2129193624407871623",
+      "title": "英雄之旅视频脚本",
+      "category": "剧本",
+      "summary": "按英雄之旅结构写故事型视频脚本，有张力、有转变，结尾给道理和行动号召。",
+      "prompt": "“Write a captivating story-based YouTube/video script about [TOPIC] using the Hero’s Journey structure. Build tension, deliver a real transformation, and finish with a powerful lesson + CTA.”",
+      "lang": "en",
+      "author": "Flagvance",
+      "authorName": "Pori",
+      "url": "https://x.com/Flagvance/status/2129193624407871623",
+      "createdAt": "2026-12-05T12:38:13.000Z",
+      "likes": 1,
+      "bookmarks": 2
+    },
+    {
+      "id": "2129186907607138455",
+      "title": "一短一暖两版邮件",
+      "category": "邮件",
+      "summary": "给定对象、主题和目标，写一版简短直接、一版温和的邮件，都在 100 词内并有明确请求。",
+      "prompt": "\"I need to email [person/role] about [topic]. My goal is [outcome]. Write 2 versions: one short and direct, one warm. Keep both under 100 words and end with a clear ask.\"",
+      "lang": "en",
+      "author": "abs_crea8or",
+      "authorName": "Abkr Sadiq | AI",
+      "url": "https://x.com/abs_crea8or/status/2129186907607138455",
+      "createdAt": "2026-12-05T12:11:31.000Z",
+      "likes": 21,
+      "bookmarks": 16
+    },
+    {
+      "id": "2129046841727873234",
+      "title": "不会被跳过的求职信",
+      "category": "求职",
+      "summary": "根据职位描述和个人经历写具体、简洁、贴合公司目标的求职信。",
+      "prompt": "\"Write a tailored cover letter for this role: {JD}. Focus on why I’m a strong fit based on my experience: {summary}. Avoid generic language. Make it specific, concise, and aligned with the company’s goals.\"",
+      "lang": "en",
+      "author": "aitechworld195",
+      "authorName": "Al Tech World",
+      "url": "https://x.com/aitechworld195/status/2129046841727873234",
+      "createdAt": "2026-12-05T02:54:57.000Z",
+      "likes": 4,
+      "bookmarks": 5
+    }
+  ]
+}

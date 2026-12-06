@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2127363816191344720",
+      "title": "四句话去掉 AI 腔",
+      "category": "润色",
+      "summary": "加在任何写作提示词末尾的 4 条规则，删形容词、用具体例子、禁用 AI 套话。",
+      "prompt": "1. \"Cut every adjective and adverb.\"\n\n2. \"Write at a 6th-grade reading level.\"\n\n3. \"Use concrete examples instead of abstract buzzwords.\"\n\n4. \"Never use words like delve, crucial, or landscape.\"",
+      "lang": "en",
+      "author": "TofuTakes",
+      "authorName": "Tofu",
+      "url": "https://x.com/TofuTakes/status/2127363816191344720",
+      "createdAt": "2026-11-30T11:27:12.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2127333291544203716",
+      "title": "求职信开头三选一",
+      "category": "求职",
+      "summary": "为求职信写 3 个具体诚实的开头句，每句不超过 25 词，只用你提供的经历。",
+      "prompt": "\"Write 3 opening lines for my cover letter for [job title] at [company]. Be specific and honest. Max 25 words each. Use only what I tell you: [your experience].\"",
+      "lang": "en",
+      "author": "SultanaAi33",
+      "authorName": "Sultana | Ai 👑",
+      "url": "https://x.com/SultanaAi33/status/2127333291544203716",
+      "createdAt": "2026-11-30T09:25:55.000Z",
+      "likes": 1,
+      "bookmarks": 0
+    }
+  ]
+}
