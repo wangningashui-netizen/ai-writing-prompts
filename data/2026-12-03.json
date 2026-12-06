@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2128319760672891022",
+      "title": "会议待办标出负责人",
+      "category": "总结",
+      "summary": "从会议笔记里列出所有待办，没写负责人的标“待确认”，不让 AI 乱猜。",
+      "prompt": "列出所有待办。没写负责人的标「待确认」，别根据上下文猜。",
+      "lang": "zh",
+      "author": "fooddeliverca",
+      "authorName": "u",
+      "url": "https://x.com/fooddeliverca/status/2128319760672891022",
+      "createdAt": "2026-12-03T02:45:47.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2128204543057956943",
+      "title": "结合简历写定制求职信",
+      "category": "求职",
+      "summary": "根据简历和职位描述写定制求职信，突出相关优势，避免空话和夸大。",
+      "prompt": "\"Using my resume [Upload Resume] and this job description [Job Description], write a tailored cover letter explaining why I'm suitable for this position at [Company Name]. Highlight relevant strengths, connect my experience to company requirements, and create a compelling opening. Avoid generic claims and exaggerated achievements while keeping the final letter professional and personal.\"",
+      "lang": "en",
+      "author": "aictchmarketing",
+      "authorName": "Mr Aictch",
+      "url": "https://x.com/aictchmarketing/status/2128204543057956943",
+      "createdAt": "2026-12-02T19:07:57.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    }
+  ]
+}

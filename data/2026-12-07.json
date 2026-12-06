@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2129690019275170093",
+      "title": "更新说明改成用户能做什么",
+      "category": "文案",
+      "summary": "把版本更新内容改写成“用户现在能做到什么”，每条一行。",
+      "prompt": "\"Rewrite these changes as what the user can do now that they couldn't before. One line each.\"",
+      "lang": "en",
+      "author": "vagifsam",
+      "authorName": "Vagif Samandarov",
+      "url": "https://x.com/vagifsam/status/2129690019275170093",
+      "createdAt": "2026-12-06T21:30:42.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2129674919302639911",
+      "title": "自由职业者回复客户邮件",
+      "category": "邮件",
+      "summary": "以自由职业者身份礼貌自信地回复客户，120 词内，结尾给出明确下一步。",
+      "prompt": "“Act as a professional freelance [your service]. Write a polite, confident reply to this client message: [paste their email]. Keep it under 120 words, friendly but not needy, and end with a clear next step.”",
+      "lang": "en",
+      "author": "94GSN",
+      "authorName": "?",
+      "url": "https://x.com/94GSN/status/2129674919302639911",
+      "createdAt": "2026-12-06T20:30:42.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2129673893048639695",
+      "title": "动笔前先问五个问题",
+      "category": "其他",
+      "summary": "在写提案等文稿的提示词末尾加一句，让 AI 先问 5 个问题再动笔，写出来更具体。",
+      "prompt": "\"Before you draft anything, ask me 5 questions. Wait for my answers.\"",
+      "lang": "en",
+      "author": "creackai",
+      "authorName": "CREACK",
+      "url": "https://x.com/creackai/status/2129673893048639695",
+      "createdAt": "2026-12-06T20:26:38.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2129659596503404870",
+      "title": "假期前给团队的通知",
+      "category": "邮件",
+      "summary": "写一条温暖的放假通知：120 词内，3 条明确要求，外加一句对团队的肯定。",
+      "prompt": "\"Write a short holiday-break message to my team [paste break dates, return date, what to keep up]. Keep it warm, under 120 words, with 3 clear expectations and one thing I'm proud of this group for.\"",
+      "lang": "en",
+      "author": "CoachingWithAI",
+      "authorName": "Coaching With AI",
+      "url": "https://x.com/CoachingWithAI/status/2129659596503404870",
+      "createdAt": "2026-12-06T19:29:49.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2129630436686971023",
+      "title": "按职位要求改简历",
+      "category": "求职",
+      "summary": "逐条对照招聘要求与简历，重排改写经历要点、列出差距和应对，不编造经历。",
+      "prompt": "Tailor my resume to this job posting.\n\nTarget role: [JOB TITLE + COMPANY]\nResume: [FULL RESUME, PHONE AND ADDRESS REMOVED]\nJob posting: [FULL POSTING TEXT]\nExtra facts: [RELEVANT WORK NOT ON MY RESUME, OPTIONAL]\nCover letter opening: [YES / NO]\n\n1. Ask me up to 3 questions if something that changes the draft is missing or unclear. Skip anything I already gave you. Wait for my answers.\n2. List every requirement in the posting as required, preferred or unclear, going by its wording. Quote the line from my resume, extra facts or answers that backs each one. Rate it Strong, Partial or Missing.\n3. Reorder and rewrite my bullets in each role so the most relevant work comes first. Use only facts I gave you. Use the posting's wording only where it truly describes what I did.\n4. For each Partial item, show how to describe the related work accurately. For each Missing item, give one honest option: address it in the cover letter, prepare an interview story, or learn it. Never imply I already have it.\n5. Make one table: requirement, type, evidence, match. Then a 2-3 sentence resume summary, the rewritten bullets by role, the gap list, and a 3-sentence cover letter opening only if I said yes. Then stop.\n\nRules:\n- Never invent experience, titles, employers, tools, skills or numbers\n- Where a number would help, write [ADD NUMBER?]. Mark guesses with (?)\n- Keep my real job titles and dates, even if the posting differs",
+      "lang": "en",
+      "author": "aitoolboxnews",
+      "authorName": "AI Toolbox",
+      "url": "https://x.com/aitoolboxnews/status/2129630436686971023",
+      "createdAt": "2026-12-06T17:33:57.000Z",
+      "likes": 6,
+      "bookmarks": 12
+    }
+  ]
+}

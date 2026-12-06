@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2128025119343915265",
+      "title": "模仿我的写作风格改写",
+      "category": "润色",
+      "summary": "先分析 3 段写作样本的语气、用词和节奏，再按这个风格改写新文字，不加信息。",
+      "prompt": "\"Study these 3 writing samples: [Insert Samples]. Identify my tone, vocabulary, sentence structure, and rhythm. Rewrite the following text to match my writing style without adding information: [Paste Text]\"",
+      "lang": "en",
+      "author": "anthara_ai",
+      "authorName": "Anthara Fairooz",
+      "url": "https://x.com/anthara_ai/status/2128025119343915265",
+      "createdAt": "2026-12-02T07:14:59.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2127961221832004013",
+      "title": "招聘官视角的求职冷邮件",
+      "category": "求职",
+      "summary": "站在招聘官角度写求职冷邮件：相关、个性化、不卑微，提高回复率。",
+      "prompt": "“Act as a recruiter and hiring manager.\n\nWrite a cold email that immediately feels relevant, personalized, and valuable instead of desperate.\n\nMy target role: [insert role]\nMy background: [insert background]\nCompany: [insert company]\nWhy I’m interested: [insert reason]\n\nThe email should:\n• sound confident\n• avoid generic phrases\n• highlight relevant value fast\n• feel human and concise\n• increase reply probability.”",
+      "lang": "en",
+      "author": "vicky_grok",
+      "authorName": "Vikas gupta",
+      "url": "https://x.com/vicky_grok/status/2127961221832004013",
+      "createdAt": "2026-12-02T03:01:05.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2127880070656123014",
+      "title": "四个写作起手式",
+      "category": "其他",
+      "summary": "起草、改写、精简、回复四个填空式写作指令，填好括号就能用。",
+      "prompt": "- Draft: \"Write a first draft of [thing] for [reader]. Goal: [outcome]. Keep it under [N] words.\"\n- Rewrite: \"Rewrite this for [reader] in a [tone] tone. Add no new facts: [paste text]\"\n- Tighten: \"Cut this by half without losing a point. List what you cut: [paste text]\"\n- Reply: \"Reply to [person] saying [my answer]. Max 3 sentences: [message]\"",
+      "lang": "en",
+      "author": "aitoolboxnews",
+      "authorName": "AI Toolbox",
+      "url": "https://x.com/aitoolboxnews/status/2127880070656123014",
+      "createdAt": "2026-12-01T21:38:37.000Z",
+      "likes": 2,
+      "bookmarks": 3
+    }
+  ]
+}

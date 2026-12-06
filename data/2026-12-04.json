@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2128863935290093720",
+      "title": "项目文档速读与风险提示",
+      "category": "总结",
+      "summary": "把项目文档总结成 5 点，列出要签的权限并标出可疑之处。",
+      "prompt": "\"Summarize this project's docs in 5 bullets, list what permissions I'd sign, and flag red flags.\"",
+      "lang": "en",
+      "author": "sogra1561175",
+      "authorName": "Soghra | AI Made Simple 🤖",
+      "url": "https://x.com/sogra1561175/status/2128863935290093720",
+      "createdAt": "2026-12-04T14:48:09.000Z",
+      "likes": 0,
+      "bookmarks": 0
+    },
+    {
+      "id": "2128531780370141673",
+      "title": "去掉公司腔，像人写的",
+      "category": "润色",
+      "summary": "把文字改得像真人写的，而不是公司公文腔。",
+      "prompt": "\"Make this sound like a human wrote it, not a corporation: [paste text]\"",
+      "lang": "en",
+      "author": "Layemie001",
+      "authorName": "LMD",
+      "url": "https://x.com/Layemie001/status/2128531780370141673",
+      "createdAt": "2026-12-03T16:48:17.000Z",
+      "likes": 2,
+      "bookmarks": 2
+    }
+  ]
+}
